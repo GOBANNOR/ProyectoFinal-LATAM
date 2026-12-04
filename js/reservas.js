@@ -68,7 +68,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     msjConvenio.style.color = 'var(--verde)';
                 }
             } else if (codigo !== '') {
-                msjConvenio.textContent = 'Código inválido. Prueba con 1111 o 2222.';
+                msjConvenio.textContent = 'Código inválido. Intente de nuevo.';
                 msjConvenio.style.color = 'var(--coral)';
             }
             calcularTotal();
