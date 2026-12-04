@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LATAM Brasil | Destinos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/secciones.css">
+</head>
+<body>
+
+    <!-- ===== BANNER DE SESIÓN ===== -->
+    <div class="banner-sesion" id="bannerSesion">
+        <span id="bannerTexto">Estás navegando como <strong>Invitado</strong></span>
+        <a href="#" class="btn-banner" id="bannerAccion">Iniciar sesión</a>
+    </div>
+
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+        <a href="../index.html" class="logo">
+            <img src="../recursos/latambrasil.png" alt="Logo LATAM Brasil">
+        </a>
+
+        <div class="header-acciones">
+            <a href="#" class="btn-reservas-menu" id="btnReservasMovil">Reservas</a>
+            
+            <button class="btn-hamburguesa" id="btnHamburguesa" aria-label="Abrir menú">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+
+        <nav class="nav-menu" id="navMenu">
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="destinos.html">Destinos</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="../index.html#contacto">Contacto</a></li>
+                <li><a href="#" class="btn-reservas-menu" id="btnReservasDesktop">Reservas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ================= DESTINOS ================= -->
+    <section id="destinos" class="section section-alt" style="padding-top: 60px;">
+        <div class="section-encabezado">
+            <span class="section-etiqueta">Destinos</span>
+            <h2>Nuestros vuelos a Brasil</h2>
+            <p>Nueve ciudades, nueve experiencias únicas. Elige tu próxima aventura.</p>
+        </div>
+
+        <div class="grid-destinos">
+
+            <!-- 1. São Paulo -->
+            <article class="tarjeta-destino">
+                <div class="tarjeta-imagen img-lightbox" data-src="../recursos/saopaulo.jpg" style="background-image: url('../recursos/saopaulo.jpg');">
+                    <span class="tarjeta-badge">Directo</span>
+                </div>
+                <div class="tarjeta-cuerpo">
+                    <h3>São Paulo <span>(GRU)</span></h3>
+                    <p>La mayor ciudad de Brasil. Centro financiero y cultural de Sudamérica.</p>
+                    <div class="tarjeta-precio">
+                        <span>Desde</span>
+                        <strong>$530 USD</strong>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 2. Río de Janeiro -->
+            <article class="tarjeta-destino">
+                <div class="tarjeta-imagen img-lightbox" data-src="../recursos/RioJaneiro.jpg" style="background-image: url('../recursos/RioJaneiro.jpg');">
+                    <span class="tarjeta-badge">Popular</span>
+                </div>
+                <div class="tarjeta-cuerpo">
+                    <h3>Río de Janeiro <span>(GIG)</span></h3>
+                    <p>Cristo Redentor, Copacabana y el Carnaval más famoso del mundo.</p>
+                    <div class="tarjeta-precio">
+                        <span>Desde</span>
+                        <strong>$671 USD</strong>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 3. Fortaleza -->
+            <article class="tarjeta-destino">
+                <div class="tarjeta-imagen img-lightbox" data-src="../recursos/Fortaleza.jpg" style="background-image: url('../recursos/Fortaleza.jpg');">
+                    <span class="tarjeta-badge">Económico</span>
+                </div>
+                <div class="tarjeta-cuerpo">
+                    <h3>Fortaleza <span>(FOR)</span></h3>
+                    <p>Playas paradisíacas, dunas y la mejor vida costera del nordeste.</p>
+                    <div class="tarjeta-precio">
+                        <span>Desde</span>
+                        <strong>$362 USD</strong>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 4. Brasília -->
+            <article class="tarjeta-destino">
+                <div class="tarjeta-imagen img-lightbox" data-src="../recursos/Brasilia.jfif" style="background-image: url('../recursos/Brasilia.jfif');">
+                    <span class="tarjeta-badge">Cultural</span>
+                </div>
+                <div class="tarjeta-cuerpo">
+                    <h3>Brasília <span>(BSB)</span></h3>
+                    <p>La capital federal, ciudad patrimonio de la humanidad por la UNESCO.</p>
+                    <div class="tarjeta-precio">
+                        <span>Desde</span>
+                        <strong>$578 USD</strong>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 5. Salvador -->
+            <article class="tarjeta-destino">
+                <div class="tarjeta-imagen img-lightbox" data-src="../recursos/SalvadorB.jfif" style="background-image: url('../recursos/SalvadorB.jfif');">
+                    <span class="tarjeta-badge">Histórico</span>
+                </div>
+                <div class="tarjeta-cuerpo">
+                    <h3>Salvador <span>(SSA)</span></h3>
+                    <p>Cuna de la cultura afrobrasileña, con su música, playas y centro histórico.</p>
+                    <div class="tarjeta-precio">
+                        <span>Desde</span>
+                        <strong>$620 USD</strong>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 6. Recife -->
+            <article class="tarjeta-destino">
+                <div class="tarjeta-imagen img-lightbox" data-src="../recursos/Recife.jfif" style="background-image: url('../recursos/Recife.jfif');">
+                    <span class="tarjeta-badge">Playas</span>
+                </div>
+                <div class="tarjeta-cuerpo">
+                    <h3>Recife <span>(REC)</span></h3>
+                    <p>La Venecia brasileña, famosa por sus canales, puentes y aguas turquesas.</p>
+                    <div class="tarjeta-precio">
+                        <span>Desde</span>
+                        <strong>$590 USD</strong>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 7. Porto Alegre -->
+            <article class="tarjeta-destino">
+                <div class="tarjeta-imagen img-lightbox" data-src="../recursos/PortoAlegre.jpg" style="background-image: url('../recursos/PortoAlegre.jpg');">
+                    <span class="tarjeta-badge">Cultural</span>
+                </div>
+                <div class="tarjeta-cuerpo">
+                    <h3>Porto Alegre <span>(POA)</span></h3>
+                    <p>Puerta de entrada al sur de Brasil, con parques y una fuerte herencia europea.</p>
+                    <div class="tarjeta-precio">
+                        <span>Desde</span>
+                        <strong>$510 USD</strong>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 8. Manaos -->
+            <article class="tarjeta-destino">
+                <div class="tarjeta-imagen img-lightbox" data-src="../recursos/Manaos.jfif" style="background-image: url('../recursos/Manaos.jfif');">
+                    <span class="tarjeta-badge">Aventura</span>
+                </div>
+                <div class="tarjeta-cuerpo">
+                    <h3>Manaos <span>(MAO)</span></h3>
+                    <p>En el corazón del Amazonas. Naturaleza salvaje y el famoso Encuentro de las Aguas.</p>
+                    <div class="tarjeta-precio">
+                        <span>Desde</span>
+                        <strong>$740 USD</strong>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 9. Florianópolis -->
+            <article class="tarjeta-destino">
+                <div class="tarjeta-imagen img-lightbox" data-src="../recursos/Florianopolis.jpg" style="background-image: url('../recursos/Florianopolis.jpg');">
+                    <span class="tarjeta-badge">Paraíso</span>
+                </div>
+                <div class="tarjeta-cuerpo">
+                    <h3>Florianópolis <span>(FLN)</span></h3>
+                    <p>La Isla de la Magia. 42 playas, deportes acuáticos y gastronomía marina.</p>
+                    <div class="tarjeta-precio">
+                        <span>Desde</span>
+                        <strong>$580 USD</strong>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <img src="../recursos/latambrasil.png" alt="LATAM Brasil" class="footer-logo">
+                <p>Conectando Latinoamérica con el mundo desde 2012. Vuela con la mejor aerolínea de Sudamérica.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navegación</h4>
+                <a href="../index.html">Inicio</a>
+                <a href="destinos.html">Destinos</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="#" id="linkRegistroFooter">Registro / Reservas</a>
+            </div>
+            <div class="footer-col">
+                <h4>Información legal</h4>
+                <a href="#">Términos y condiciones</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contacto</h4>
+                <p>servicios@latam.com</p>
+                <p>+51 213-8200</p>
+                <p>Av. José Pardo 513, Miraflores</p>
+            </div>
+        </div>
+        <p class="footer-copy">&copy; 2025 LATAM Brasil. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- MODAL LIGHTBOX -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-cerrar" id="lightboxCerrar">&times;</span>
+        <img id="lightboxImg" src="" alt="Imagen ampliada">
+    </div>
+
+    <!-- MODAL LOGIN / REGISTRO UNIFICADO -->
+    <div id="modalAutenticacion" class="modal-login-fondo">
+        <div class="login-caja">
+            <div class="login-tabs">
+                <button type="button" class="tab-btn activo" id="tabLoginModal">Ingresar</button>
+                <button type="button" class="tab-btn" id="tabRegistroModal">Registrarse</button>
+            </div>
+
+            <!-- Formulario Ingresar -->
+            <form id="formLoginModal" class="login-form-modal">
+                <div class="campo">
+                    <label for="logEmail">Correo electrónico</label>
+                    <input type="email" id="logEmail" placeholder="tucorreo@ejemplo.com" required>
+                </div>
+                <div class="campo">
+                    <label for="logPassword">Contraseña</label>
+                    <input type="password" id="logPassword" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="btn btn-primario" style="width: 100%; margin-top: 10px;">Ingresar</button>
+                <button type="button" class="btn btn-secundario cerrar-modal-btn" style="width: 100%; margin-top: 10px; color: var(--gris-texto); border-color: var(--gris-texto);">Cancelar</button>
+            </form>
+
+            <!-- Formulario Registro -->
+            <form id="formRegistroModal" class="login-form-modal" style="display: none;">
+                <div class="campo">
+                    <label for="regNombre">Nombre completo</label>
+                    <input type="text" id="regNombre" placeholder="Ej. Juan Pérez" required>
+                </div>
+                <div class="campo">
+                    <label for="regEmail">Correo electrónico</label>
+                    <input type="email" id="regEmail" placeholder="tucorreo@ejemplo.com" required>
+                </div>
+                <div class="campo">
+                    <label for="regPassword">Contraseña</label>
+                    <input type="password" id="regPassword" placeholder="Mínimo 6 caracteres" minlength="6" required>
+                </div>
+                <button type="submit" class="btn btn-primario" style="width: 100%; margin-top: 10px;">Crear cuenta</button>
+                <button type="button" class="btn btn-secundario cerrar-modal-btn" style="width: 100%; margin-top: 10px; color: var(--gris-texto); border-color: var(--gris-texto);">Cancelar</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/sesion.js"></script>
+</body>
+</html>
